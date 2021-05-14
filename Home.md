@@ -1,0 +1,1 @@
+gitinspector -f ** -l -T -r -HlmrTw -x build/* -x package-lock.json -x yarn.lock -x author:Dhruv -F html > analyse.html
